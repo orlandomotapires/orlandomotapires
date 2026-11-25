@@ -1,16 +1,17 @@
-# Orlando Mota 👨‍💻
+# Orlando Mota Pires
 
-Hello there! I'm Orlando Mota, my main interest topics are quantum computing, machine learning and simulations.
+Computer engineer working on quantum computing, high-performance computing and biosignals.
 
-## 📚 About Me
+I studied Computer Engineering at Universidade Senai Cimatec (2021–2026), with an exchange at RWTH Aachen University. From 2025 to August 2026 I worked at the Fraunhofer Institute for Production Technology IPT, applying QAOA and quantum annealing to graph partitioning for high-precision cutting simulations. That work became my bachelor's thesis.
 
-I am a Computer Engineering student at Universidade Senai CIMATEC. Currently, I am working full-time at the Fraunhofer IPT in the field of high-precision cutting simulation using quantum computing.
+## Start here
 
-In addition, I am pursuing a sandwich degree program at RWTH Aachen University, with a focus on Quantum Information and Computing.
+- **[Ket Lab](https://github.com/orlandomotapires/ket-lab)**: learn quantum computing by writing Qiskit or PennyLane code and watching the state change. [Open it in your browser](https://orlandomotapires.github.io/ket-lab/).
+- **[HDD Studio](https://github.com/orlandomotapires/hybrid_domain_decomposition)**: reorders sparse matrices into diagonal blocks with METIS, quantum annealing or QAOA. The software behind my thesis.
+- **[Seizures-analysis](https://github.com/orlandomotapires/Seizures-analysis)**: EEG time series and Detrended Fluctuation Analysis around epileptic seizures.
 
-During my undergraduate studies, I have conducted scientific research projects in the areas of High-Performance Computing (HPC), Machine Learning, and Quantum Computing. I am also the co-founder of a student-led initiative called the Programming Club at Universidade Senai CIMATEC.
+Papers, the thesis PDF and the rest of my work are on **[orlandomotapires.github.io](https://orlandomotapires.github.io/)**.
 
-## 🌐 Connect with me:
+## Elsewhere
 
-<a href="https://www.linkedin.com/in/orlando-mota-0360a5209/"><img align="left" alt="LinkedIn" width="35px" src="https://user-images.githubusercontent.com/80331468/270190539-60d7da88-5151-4841-a44b-6fad612242d8.png" /></a>
-<a href="http://lattes.cnpq.br/3947473564013190"><img align="left" alt="Lattes" width="27px" src="https://ceara.fiocruz.br/portal/wp-content/uploads/2021/06/path45-2.png" /></a>
+[LinkedIn](https://www.linkedin.com/in/orlando-mota-0360a5209/) · [Lattes](http://lattes.cnpq.br/3947473564013190) · [CV (PDF)](https://orlandomotapires.github.io/assets/pdf/CV-OrlandoMota.pdf)
