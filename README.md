@@ -2,7 +2,7 @@
 
 Computer engineer working on quantum computing, high-performance computing and biosignals.
 
-I studied Computer Engineering at Universidade Senai Cimatec (2021–2026), with an exchange at RWTH Aachen University. From 2025 to August 2026 I worked at the Fraunhofer Institute for Production Technology IPT, applying QAOA and quantum annealing to graph partitioning for high-precision cutting simulations. That work became my bachelor's thesis.
+I studied Computer Engineering at Universidade Senai Cimatec (2021–2026), with an exchange at RWTH Aachen University. From February 2025 to September 2026 I worked at the Fraunhofer Institute for Production Technology IPT, applying QAOA and quantum annealing to graph partitioning for high-precision cutting simulations. That work became my bachelor's thesis.
 
 ## Start here
 
